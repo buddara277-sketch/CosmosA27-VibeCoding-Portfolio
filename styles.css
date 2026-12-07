@@ -54,3 +54,31 @@ linear-gradient(135deg,#f5faff 0%,#eaf4ff 48%,#f2f5ff 100%)}
 .footer{color:#7183a3}.footer .brand{color:#1a2e52}.footer-links{display:flex;gap:20px}.footer-links a{font:8px var(--mono);letter-spacing:.11em;color:#526b96}
 @media(max-width:680px){.nav{background:rgba(242,248,255,.98)}.contact-actions{align-items:flex-start;flex-direction:column}.footer-links{width:100%;order:2}.footer>span{order:3}}
 .contact-actions{display:flex;gap:12px;flex-wrap:wrap}
+
+
+/* COSMOSA27 — visible blue-to-sky section bands */
+html,body{background:#eaf5ff!important}
+body{background:linear-gradient(180deg,#d9efff 0%,#eaf5ff 17%,#dcecff 34%,#f1f8ff 51%,#d5eaff 68%,#e8f4ff 84%,#dceeff 100%)!important;color:#142b50}
+body:before{z-index:0!important;position:fixed!important;opacity:.72;background:
+radial-gradient(ellipse at 18% 12%,rgba(75,190,224,.22),transparent 30%),
+radial-gradient(ellipse at 82% 30%,rgba(94,132,232,.2),transparent 34%),
+radial-gradient(ellipse at 22% 68%,rgba(72,159,222,.18),transparent 32%),
+radial-gradient(ellipse at 78% 88%,rgba(132,157,244,.18),transparent 30%)!important}
+body>*{position:relative;z-index:1}
+.header{background:rgba(232,245,255,.72);backdrop-filter:blur(16px)}
+.hero{background:linear-gradient(115deg,rgba(205,235,255,.74),rgba(235,246,255,.42) 58%,rgba(216,231,255,.58))}
+.intro{background:linear-gradient(110deg,rgba(222,239,255,.94),rgba(202,226,250,.72))}
+.projects{background:linear-gradient(125deg,rgba(240,248,255,.92),rgba(218,236,255,.84) 55%,rgba(230,239,255,.9))}
+.process{background:linear-gradient(110deg,rgba(205,229,251,.9),rgba(224,240,255,.82))}
+.stack{background:linear-gradient(120deg,rgba(235,246,255,.94),rgba(205,229,251,.84))}
+.hero,.intro,.projects,.process,.stack{isolation:isolate}
+.hero:before,.intro:before,.projects:before,.process:before,.stack:before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:calc((1168px - 100vw)/2);width:100vw;pointer-events:none}
+.hero:before{background:linear-gradient(120deg,#d8efff,#eaf5ff 58%,#dfeaff)}
+.intro:before{background:linear-gradient(115deg,#dceeff,#cfe6fb 55%,#e2efff)}
+.projects:before{background:linear-gradient(120deg,#f0f8ff,#dcecff 50%,#edf5ff)}
+.process:before{background:linear-gradient(110deg,#cfe6fa,#dceeff 55%,#cfe4fa)}
+.stack:before{background:linear-gradient(115deg,#eaf5ff,#d4e9fb 55%,#e6f0ff)}
+@media(max-width:1224px){.hero:before,.intro:before,.projects:before,.process:before,.stack:before{left:-28px;width:calc(100% + 56px)}}
+.project-card{background:rgba(255,255,255,.86)}
+.project-visual{background:linear-gradient(135deg,#c9e6fa,#e2eaff)}
+.contact{background:linear-gradient(120deg,#bfe5f8,#d6e5ff 52%,#e6dcff)}
