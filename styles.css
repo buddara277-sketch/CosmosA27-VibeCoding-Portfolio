@@ -82,3 +82,177 @@ body>*{position:relative;z-index:1}
 .project-card{background:rgba(255,255,255,.86)}
 .project-visual{background:linear-gradient(135deg,#c9e6fa,#e2eaff)}
 .contact{background:linear-gradient(120deg,#bfe5f8,#d6e5ff 52%,#e6dcff)}
+
+
+/* COSMOSA27 — balanced luminous theme + safe content visibility */
+:root{
+  --bg:#f4f8ff;
+  --bg2:#eaf3ff;
+  --panel:rgba(255,255,255,.82);
+  --line:rgba(45,76,132,.16);
+  --text:#182b4b;
+  --muted:#607493;
+  --cyan:#079db5;
+  --violet:#7566d9;
+  --blue:#4778d5;
+  --font:"Manrope",sans-serif;
+  --mono:"DM Mono",monospace;
+}
+html{background:#f4f8ff}
+body{
+  background:linear-gradient(180deg,#f5f9ff 0%,#edf6ff 42%,#f8faff 100%);
+  color:#182b4b;
+  font-family:"Manrope",sans-serif;
+}
+body:before{
+  z-index:-1;
+  background:
+    radial-gradient(ellipse at 82% 7%,rgba(108,158,244,.18),transparent 30%),
+    radial-gradient(ellipse at 10% 27%,rgba(93,211,219,.13),transparent 28%),
+    radial-gradient(ellipse at 88% 65%,rgba(164,151,241,.13),transparent 30%),
+    linear-gradient(180deg,#f5f9ff,#edf6ff 48%,#f8faff);
+}
+.noise{opacity:.012;z-index:0}
+main{position:relative;z-index:1}
+.header{
+  background:rgba(247,251,255,.78);
+  border-bottom-color:rgba(75,105,158,.15);
+  backdrop-filter:blur(18px);
+}
+.brand{color:#1b3156}
+.brand-accent{color:#5278d5}
+.nav{color:#526987}
+.nav a:hover,.nav-contact{color:#20395f}
+.nav-contact{border-color:rgba(67,103,166,.24)}
+.hero,.intro,.projects,.process,.stack,.contact{
+  position:relative;
+  isolation:isolate;
+}
+.hero:before,.intro:before,.projects:before,.process:before,.stack:before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  top:0;bottom:0;
+  left:50%;
+  width:100vw;
+  transform:translateX(-50%);
+  pointer-events:none;
+}
+.hero:before{
+  background:
+    radial-gradient(ellipse at 78% 42%,rgba(113,169,244,.18),transparent 36%),
+    linear-gradient(115deg,#e1f2ff 0%,#f1f8ff 55%,#e7edff 100%);
+}
+.intro:before{
+  background:linear-gradient(110deg,#edf7ff 0%,#dceeff 52%,#eaf2ff 100%);
+}
+.projects:before{
+  background:
+    radial-gradient(ellipse at 85% 20%,rgba(145,176,244,.14),transparent 34%),
+    linear-gradient(120deg,#f8fbff 0%,#eaf4ff 52%,#f1f4ff 100%);
+}
+.process:before{
+  background:linear-gradient(110deg,#dceeff 0%,#e8f4ff 52%,#dceafa 100%);
+}
+.stack:before{
+  background:linear-gradient(115deg,#f0f7ff 0%,#e2efff 55%,#edf2ff 100%);
+}
+.hero h1,.intro h2,.projects h2,.process h2,.stack h2,.contact h2{
+  color:#1b3156;
+}
+.hero-lead,.intro-text,.section-heading>p,.process-head p,.stack-layout>div:first-child>p{
+  color:#5d7293;
+}
+.eyebrow,.section-kicker,.project-type{color:#58739d}
+.eyebrow i{color:#8095bb}
+.gradient-text{
+  background:linear-gradient(100deg,#079db5 0%,#477bd7 52%,#8170df 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.muted{color:#8295b5}
+.hero-meta,.hero-bottom{color:#7185a6}
+.hero-meta b{color:#a1b1ca}
+.hero-bottom{border-top-color:rgba(55,89,145,.17)}
+.hero-bottom a{color:#4d6c9b}
+.button-primary{
+  color:#fff;
+  background:linear-gradient(105deg,#159fb9,#5b8be0 62%,#8c7be2);
+  box-shadow:0 10px 26px rgba(67,119,199,.2);
+}
+.button-quiet{
+  color:#345078;
+  border-color:rgba(65,99,160,.25);
+  background:rgba(255,255,255,.52);
+}
+.orbit{border-color:rgba(73,116,194,.28)}
+.orbit-two{border-color:rgba(12,164,184,.24)}
+.planet-main{
+  box-shadow:inset -22px -17px 38px rgba(27,46,105,.24),0 0 70px rgba(95,133,255,.2),0 0 150px rgba(83,111,225,.1);
+}
+.planet-small{box-shadow:0 0 32px rgba(108,186,255,.3)}
+.art-label{color:#62799d}
+.art-cross{color:#6381dc}
+.intro,.process,.stack{border-top-color:rgba(66,98,157,.13)}
+.capabilities,.capability,.steps,.step,.stack-groups,.stack-group{border-color:rgba(55,89,145,.16)}
+.capability span,.step>span,.stack-group>span{color:#7186a8}
+.capability strong,.step h3{color:#20385f}
+.capability small,.step p{color:#627997}
+.project-card{
+  background:linear-gradient(145deg,rgba(255,255,255,.96),rgba(239,246,255,.92));
+  border-color:rgba(75,111,174,.2);
+  box-shadow:0 12px 32px rgba(54,85,142,.07);
+}
+.project-card:hover{border-color:rgba(75,124,210,.4);box-shadow:0 18px 38px rgba(54,85,142,.12)}
+.project-visual{background:linear-gradient(135deg,#d6eaff,#e9eaff)}
+.visual-index,.project-type{color:#5d769f}
+.project-info h3{color:#1e355c}
+.project-info p{color:#5d7292}
+.tags span{
+  color:#49648e;
+  border-color:rgba(77,109,168,.2);
+  background:rgba(255,255,255,.55);
+}
+.project-links a{color:#087f9a}
+.project-status{color:#7184a4}
+.chat-window,.dashboard{
+  background:rgba(250,252,255,.97);
+  border-color:rgba(89,126,198,.32);
+  box-shadow:0 15px 42px rgba(66,95,151,.15);
+}
+.chat-head{color:#294064}
+.chat-bubble{background:#e2ebff;color:#294064}
+.bubble-b{background:#d7f3f4}
+.chat-bubble small,.chat-input{color:#7184a5}
+.notes-sheet,.board,.phone-frame{box-shadow:0 18px 40px rgba(57,85,142,.17)}
+.stack-group b{
+  color:#3e587f;
+  border-color:rgba(78,111,171,.2);
+  background:rgba(255,255,255,.6);
+}
+.contact{
+  background:
+    radial-gradient(ellipse at 82% 45%,rgba(137,166,245,.2),transparent 40%),
+    linear-gradient(120deg,#d9f1ff 0%,#e5edff 54%,#f0eaff 100%);
+  border-color:rgba(93,128,194,.22);
+  box-shadow:0 16px 42px rgba(68,99,158,.08);
+}
+.contact-content>p{color:#627da5}
+.contact-content h2{color:#1b3156}
+.contact-orbit{border-color:rgba(90,125,210,.25);box-shadow:0 0 0 45px rgba(126,161,255,.045),0 0 0 95px rgba(126,161,255,.035)}
+.contact-foot{border-top-color:rgba(55,89,145,.16);color:#6c80a3}
+.contact-foot a,.footer-links a{color:#4c6590}
+.footer{color:#7183a3}
+.footer .brand{color:#1a2e52}
+.footer-links{display:flex;gap:20px}
+.footer-links a{font:8px var(--mono);letter-spacing:.11em}
+.reveal,.reveal.visible{
+  opacity:1!important;
+  transform:none!important;
+}
+@media(max-width:680px){
+  .nav{background:rgba(246,250,255,.98)}
+  .contact-actions{align-items:flex-start;flex-direction:column}
+  .footer-links{width:100%;order:2}
+  .footer>span{order:3}
+  .hero:before,.intro:before,.projects:before,.process:before,.stack:before{width:100vw}
+}
